@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    p {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    h1 {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    form {
+      padding: 20px 20px 20px 20px;
+    }
+
+    #Message {
+      width: 100%;
+      height: 150px;
+      padding: 8px 8px 8px 8px;
+      border: none;
+      border-radius: 8px;
+      background-color: rgb(242, 242, 242);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    input {
+      padding: 8px 8px 8px 8px;
+      border: none;
+      border-radius: 8px;
+      background-color: rgb(242, 242, 242);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    label {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      margin-bottom: 8px;
+    }
+
+    .button {
+      background-color: black;
+      color: white;
+    }
+
+  </style>
+
+
+</head>
+<body>
+
+  <!-- This div is the main container housing 
+   contact and form -->
+  <div style="display: flex; padding: 50px;
+   flex-direction: row; background-color: rgb(202, 202, 202);"> 
+
+    <!-- The contact destails starts from here -->
+    <div style="background-color: white; padding-left: 20px; padding-right: 20px; width: 500px;">
+       <h1>Get in touch</h1>
+        <p><small>Email:</small> <br>okochaifeoma93@gmail.com</p>
+       <p><small>Phone:</small> <br>+2347065051806</p>
+       <p><small>Address: </small><br>Lagos, Nigeria</p>
+       <p><small>Follow us</small> <br> <img src="https://cdn-icons-png.flaticon.com/128/1384/1384015.png" width="24" alt="Instagram"> 
+        <img src="https://cdn-icons-png.flaticon.com/128/2168/2168281.png" width="24" alt="Facebook">
+        <img src="https://cdn-icons-png.flaticon.com/128/1384/1384014.png" width="24" alt="LinkedIn">
+        <img src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png" width="24" alt="Twitter"></p>
+    </div>
+
+    <!-- The form starts from here -->
+      <div class="form" style="background-color: white; width: 500px;">
+        <form action="">
+          <!-- Name and Email container grouped -->
+            <div style="display: flex; margin-bottom: 16px; width: 100%;">
+                <div style="display: grid; width: 100%;">
+                    <label for="name">Your Name</label>
+                    <input style="margin-right: 10px;" type="text" name="name" 
+                      id="name" placeholder="Your full name">
+                 </div> 
+                 <div style="display: grid; width: 100%;">
+                    <label for="name">Email Address</label>
+                    <input type="text" name="name" id="Email" placeholder="Your email address">
+                 </div>
+            </div>
+        
+            <!-- Message container -->
+            <div style=" margin-bottom: 16px; margin-right: 16px;">
+                <label for="Messages">Message</label>
+                <textarea name="Message" id="Message" placeholder="Write something..."></textarea>
+            </div>
+
+            <!-- Button container -->
+            <div>
+              <input class="button" style="width: 100%;" type="submit" value="Send Message">
+             </div>
+        </form>
+      </div>
+  </div>
+
+  <!-- At a point in this code, I got so confused...
+   especially in trying to know which is for which in divs -->
+
+
+</body>
+</html>
