@@ -43,6 +43,21 @@
       color: white;
     }
 
+    .button2 {
+      background-color: #bfff8a;
+      border-radius: 40px;
+      padding: 8px 16px;
+
+    }
+
+    .subscribe-form{
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    .placeholder::placeholder{
+      color: #f9f9f9;
+    }
+
   </style>
 
 
@@ -63,7 +78,7 @@
        <p><small>Follow us</small> <br> <img src="https://cdn-icons-png.flaticon.com/128/1384/1384015.png" width="24" alt="Instagram"> 
         <img src="https://cdn-icons-png.flaticon.com/128/2168/2168281.png" width="24" alt="Facebook">
         <img src="https://cdn-icons-png.flaticon.com/128/1384/1384014.png" width="24" alt="LinkedIn">
-        <img src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png" width="24" alt="Twitter logo"></p>
+        <img src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png" width="24" alt="Twitter"></p>
     </div>
 
     <!-- The form starts from here -->
@@ -98,6 +113,62 @@
 
   <!-- At a point in this code, I got so confused...
    especially in trying to know which is for which in divs -->
+
+
+
+
+<!-- I'm going to start creating a new section here-->
+ <!-- a newsletter form -->
+
+ <!-- Here is the image reference from Pinterest -->
+  <img src="https://i.pinimg.com/1200x/a3/9e/26/a39e2601e867a205d595d8e42c4b2b4e.jpg" alt="newsletter image" width="500">
+
+ <form action="Subscribers">
+
+  <!-- This is the main container -->
+   <div  style="display: flex; flex-direction: row; background-color: #0D4243; padding: 20px 50px; border: none; border-radius: 20px; gap: 50px;">
+
+    <!-- This is the left container -->
+    <div  style="width: 100%; align-content: center;">
+      <!-- This is the subscribe header container -->
+       <div><h1 style="color: white;">Subscribe to our newsletter</h1></div>
+      <!-- This is the description container -->
+       <div><p style="color: #f9f9f9;">Subscribe to our newsletter and be the 
+        first to receive insights, updates, and 
+        expert tips on optimizing your financial management.
+       </p></div>
+    </div>
+
+    <!-- This is the right container -->
+     <div style="width: 100%; align-content: center;">
+      <!-- This is the email input container -->
+       <div>
+        <label style="color: white;" for="Email">Stay up to date</label>
+        <!-- This contains the email input and button -->
+        <div style="margin-top: 8px; display: flex; flex-direction: row; gap: 8px;">
+          <input class="placeholder" style="background-color: #1F524B; width: 100%; min-width: 100px;
+          border-radius: 40px; padding: 8px 16px;" type="text" for="Email" placeholder="Enter your email">
+        <input type="button" value="Subscribe" type="submit" class="button2">
+        </div>
+
+        <!-- Terms and condition -->
+        <p style="color: white;">By subscribing, you agree to our <a href="" style="color: white;">Privacy Policy</a></p>
+       </div>
+     </div>
+
+
+
+
+   </div>
+
+
+
+
+
+
+
+ </form>
+
 
 
 </body>
